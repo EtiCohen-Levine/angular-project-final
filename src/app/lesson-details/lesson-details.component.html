@@ -1,0 +1,12 @@
+
+<div *ngIf="lesson" class="lesson-details">
+  <hr>
+  <h4>פרטי השיעור:</h4>
+  <p>שם השיעור: {{ lesson.name }}</p>
+  <p>מורה: {{ lesson.teacherName }}</p>
+  <p>מספר מפגשים: {{ lesson.numberOfMeetings }}</p>
+  <p>תאריך התחלה: {{ lesson.startDate | date: 'longDate' }}</p>
+  <p>מחיר: {{ lesson.price }} ₪</p>
+  <p>יום: {{ lesson.day }}</p>
+  <p>שעה: {{ lesson.time }}</p>
+</div>

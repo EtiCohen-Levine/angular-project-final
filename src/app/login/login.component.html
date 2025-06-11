@@ -1,0 +1,14 @@
+
+<form (ngSubmit)="onSubmit()">
+    <div>
+        <label for="username">שם משתמש:</label>
+        <input type="text" id="username" name="username" [(ngModel)]="username" required>
+    </div>
+    <div>
+        <label for="userpassword">סיסמה:</label>
+        <input type="password" id="userpassword" name="userpassword" [(ngModel)]="userpassword" required>
+    </div>
+    <button type="submit">התחבר</button>
+    <div *ngIf="loginError" class="error-message">שם משתמש או סיסמה אינם נכונים</div>
+
+</form>

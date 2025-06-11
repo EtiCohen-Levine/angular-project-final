@@ -1,0 +1,34 @@
+<h2>רשימת נרשמות</h2>
+
+<div>
+  <label for="lessonFilter">סנן לפי שיעור:</label>
+  <select id="lessonFilter" [(ngModel)]="selectedLesson" (change)="filterByLesson()">
+    <option value="">הכל</option>
+    <option *ngFor="let lesson of lessons" [value]="lesson">{{ lesson }}</option>
+  </select>
+</div>
+
+<div  class="ag-theme-alpine" style="height: 500px; width: 100%; margin-top: 20px;">
+  <ag-grid-angular
+    [columnDefs]="columnDefs"
+    [rowData]="rowData"
+    [theme]="'legacy'" 
+  ></ag-grid-angular>
+</div>
+
+<div *ngIf="showDetailsModal && selectedRegistrant" class="modal">
+  <div class="modal-content">
+    <span class="close-button" (click)="closeDetailsModal()">&times;</span>
+    <h3>פרטי נרשם</h3>
+    <p>שם מלא: {{ selectedRegistrant.fullName }}</p>
+    <p>טלפון: {{ selectedRegistrant.phoneNumber }}</p>
+    <p>מספר זהות: {{ selectedRegistrant.identityNumber }}</p>
+    <p>שיעור: {{ selectedRegistrant.lesson }}</p>
+    <p>מחיר: {{ selectedRegistrant.price }} ₪</p>
+    <p>תאריך רישום: {{ selectedRegistrant.registrationDate | date: 'longDate' }}</p>
+   <p>שולם: {{ selectedRegistrant.isPaid ? 'כן' : 'לא' }}</p>
+ 
+  </div>
+</div>
+
+<div *ngIf="showDetailsModal" class="modal-backdrop"></div>

@@ -1,0 +1,24 @@
+
+@import 'ag-grid-community/styles/ag-theme-alpine.css';
+
+.lessons-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.lesson-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.lesson-card h3 {
+  margin-top: 0;
+}
+
+.lesson-card.started {
+  background-color: #f0f8ff; 
+  font-weight: bold;
+}

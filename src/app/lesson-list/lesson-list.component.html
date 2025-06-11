@@ -1,0 +1,19 @@
+<h2>רשימת שיעורים</h2>
+
+<div class="lessons-grid">
+  <div *ngFor="let lesson of lessons" class="lesson-card" [class.started]="isLessonStarted(lesson.startDate)">
+    <h3>{{ lesson.name }}</h3>
+    <app-lesson-details [lesson]="lesson"></app-lesson-details>
+  </div>
+</div>
+
+<hr>
+
+<h2>רשימת שיעורים (טבלה - ag-Grid)</h2>
+<div class="ag-theme-alpine" style="height: 400px; width: 100%;">
+  <ag-grid-angular
+    [columnDefs]="columnDefs"
+    [rowData]="rowData"
+    [getRowStyle]="getRowStyle"
+  ></ag-grid-angular>
+</div>

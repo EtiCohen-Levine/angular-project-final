@@ -1,0 +1,80 @@
+/* סגנונות בסיסיים לגוף הדף (אופציונלי - אם את רוצה רקע יפה לדף כולו) */
+/* body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+} */
+
+/* סגנון עבור הטופס */
+form {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  width: 350px;
+  text-align: right; /* יישור לימין עבור עברית */
+}
+
+form h2 {
+  color: #333;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* סגנון עבור כל קבוצת שדה (label ו-input) */
+form div {
+  margin-bottom: 20px;
+}
+
+form label {
+  display: block;
+  margin-bottom: 5px;
+  color: #555;
+  font-weight: bold;
+}
+
+form input[type="text"],
+form input[type="password"] {
+  width: calc(100% - 12px); /* רוחב מלא עם קצת מרווח פנימי */
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-sizing: border-box; /* כדי שה padding לא ישפיע על הרוחב הכולל */
+  font-size: 16px;
+}
+
+form input[type="text"]:focus,
+form input[type="password"]:focus {
+  border-color: #007bff; /* צבע פוקוס כחול */
+  outline: none; /* הסרת קו מתאר ברירת מחדל של הדפדפן */
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5); /* הוספת צל זוהר קל */
+}
+
+/* סגנון עבור כפתור ההתחברות */
+form button[type="submit"] {
+  background-color: #007bff;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: background-color 0.3s ease;
+  width: 100%;
+}
+
+form button[type="submit"]:hover {
+  background-color: #0056b3;
+}
+
+/* סגנון עבור הודעת השגיאה */
+.error-message {
+  color: #dc3545; /* צבע אדום לשגיאה */
+  margin-top: 15px;
+  font-size: 14px;
+  text-align: center;
+}
